@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { asc } from "drizzle-orm";
 import { db } from "@/db";
 import { programs, schedules, testimonials } from "@/db/schema";
@@ -88,9 +89,11 @@ export default async function HomePage() {
       {/* TENTANG */}
       <section id="tentang" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-20">
         <div className="grid items-center gap-10 md:grid-cols-2">
-          <img
+          <Image
             src="/images/about.jpg"
             alt="Latihan di M.S.F.A"
+            width={800}
+            height={600}
             className="h-full w-full rounded-2xl border border-zinc-800 object-cover"
           />
           <div>
