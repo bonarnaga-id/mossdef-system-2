@@ -43,6 +43,14 @@ export function Navbar() {
             </Link>
           ))}
           <Link
+            href="https://github.com/bonarnaga-id/mossdef-system-2"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-medium text-zinc-300 transition hover:text-emerald-400"
+          >
+            Source Code
+          </Link>
+          <Link
             href="/daftar"
             className="rounded-full bg-emerald-500 px-5 py-2 text-sm font-bold text-zinc-950 transition hover:bg-emerald-400"
           >
@@ -77,6 +85,15 @@ export function Navbar() {
               {l.label}
             </Link>
           ))}
+          <Link
+            href="https://github.com/bonarnaga-id/mossdef-system-2"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setOpen(false)}
+            className="block py-2 text-sm font-medium text-zinc-300 hover:text-emerald-400"
+          >
+            Source Code
+          </Link>
           <Link
             href="/daftar"
             onClick={() => setOpen(false)}

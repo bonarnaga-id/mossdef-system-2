@@ -1,9 +1,9 @@
 [
   {
     "route": "/",
-    "firstLoadUncompressedJsBytes": 537149,
+    "firstLoadUncompressedJsBytes": 537615,
     "firstLoadChunkPaths": [
-      ".next\\static\\chunks\\0-hxh3q-mddxv.js",
+      ".next\\static\\chunks\\13d-0c.r0k86b.js",
       ".next\\static\\chunks\\0d3shmwh5_nmn.js",
       ".next\\static\\chunks\\16joj-w8x5b8c.js",
       ".next\\static\\chunks\\16i90eio_ss7o.js",
@@ -15,9 +15,9 @@
   },
   {
     "route": "/daftar",
-    "firstLoadUncompressedJsBytes": 527009,
+    "firstLoadUncompressedJsBytes": 527475,
     "firstLoadChunkPaths": [
-      ".next\\static\\chunks\\0-hxh3q-mddxv.js",
+      ".next\\static\\chunks\\13d-0c.r0k86b.js",
       ".next\\static\\chunks\\0d3shmwh5_nmn.js",
       ".next\\static\\chunks\\02f2ieq-9.k3e.js",
       ".next\\static\\chunks\\16i90eio_ss7o.js",
@@ -29,9 +29,9 @@
   },
   {
     "route": "/kontak",
-    "firstLoadUncompressedJsBytes": 524768,
+    "firstLoadUncompressedJsBytes": 525234,
     "firstLoadChunkPaths": [
-      ".next\\static\\chunks\\0-hxh3q-mddxv.js",
+      ".next\\static\\chunks\\13d-0c.r0k86b.js",
       ".next\\static\\chunks\\0d3shmwh5_nmn.js",
       ".next\\static\\chunks\\04-sd4n463d.-.js",
       ".next\\static\\chunks\\16i90eio_ss7o.js",
@@ -43,9 +43,9 @@
   },
   {
     "route": "/_not-found",
-    "firstLoadUncompressedJsBytes": 522675,
+    "firstLoadUncompressedJsBytes": 523141,
     "firstLoadChunkPaths": [
-      ".next\\static\\chunks\\0-hxh3q-mddxv.js",
+      ".next\\static\\chunks\\13d-0c.r0k86b.js",
       ".next\\static\\chunks\\0d3shmwh5_nmn.js",
       ".next\\static\\chunks\\16i90eio_ss7o.js",
       ".next\\static\\chunks\\0dgq26a5_oy.a.js",
@@ -56,9 +56,9 @@
   },
   {
     "route": "/admin",
-    "firstLoadUncompressedJsBytes": 522675,
+    "firstLoadUncompressedJsBytes": 523141,
     "firstLoadChunkPaths": [
-      ".next\\static\\chunks\\0-hxh3q-mddxv.js",
+      ".next\\static\\chunks\\13d-0c.r0k86b.js",
       ".next\\static\\chunks\\0d3shmwh5_nmn.js",
       ".next\\static\\chunks\\16i90eio_ss7o.js",
       ".next\\static\\chunks\\0dgq26a5_oy.a.js",

@@ -38,6 +38,16 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 <li><Link href="/#jadwal" className="hover:text-emerald-400">Jadwal</Link></li>
                 <li><Link href="/daftar" className="hover:text-emerald-400">Pendaftaran</Link></li>
                 <li><Link href="/kontak" className="hover:text-emerald-400">Kontak</Link></li>
+                <li>
+                  <Link
+                    href="https://github.com/bonarnaga-id/mossdef-system-2"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-emerald-400"
+                  >
+                    Source Code
+                  </Link>
+                </li>
               </ul>
             </div>
             <div className="text-sm">
@@ -51,6 +61,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </div>
           <div className="border-t border-zinc-900 py-4 text-center text-xs text-zinc-600">
             © {new Date().getFullYear()} MOSSDEF SYSTEM & M.S.F.A. Semua hak dilindungi.
+            <span className="ml-2 text-emerald-500">Open Source oleh MZF - 2026</span>
           </div>
         </footer>
       </body>
